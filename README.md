@@ -1,4 +1,4 @@
-# TeensyLED
+# TeensyLED | Teensy Board Program for TouchDesigner
 
 **Low-latency WS2812B LED driver for Teensy 4.1, controlled over USB serial from TouchDesigner.**
 
